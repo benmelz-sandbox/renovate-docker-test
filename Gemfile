@@ -1,4 +1,4 @@
 source 'https://rubygems.org'
-ruby file: '.ruby-version'
+ruby '3.4.10'
 
 gem 'rubocop'
